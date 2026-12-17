@@ -32,3 +32,6 @@ Add your dashboard screenshot here.
 Conclusion
 
 This dashboard provides an interactive view of financial performance and helps users explore business metrics across different dimensions.
+## Dashboard Preview
+
+![Financial Sales Dashboard](Sales%20report2.jpg)
